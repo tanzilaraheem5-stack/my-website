@@ -1,0 +1,382 @@
+
+*{box-sizing:border-box}
+body{margin:0;font-family:Poppins,sans-serif;background:#f6f9fc;color:#1e293b;padding-bottom:42px}
+.top-bar{background:#0b3d91;color:#fff;font-size:14px;padding:7px 0}
+.navbar{background:#fff;box-shadow:0 2px 12px rgba(0,0,0,.07)}
+.brand{font-size:23px;font-weight:700;color:#0b3d91!important}
+.brand span{color:#4da3ff}
+.nav-link{color:#334155!important;font-weight:500;margin:0 4px;border-radius:7px;transition:.25s}
+.nav-link:hover,.nav-link.active{background:#e8f2ff;color:#0b3d91!important}
+.cart-button,.main-btn{background:#0b3d91;color:#fff;border:0;border-radius:8px;padding:10px 18px;font-weight:600}
+.cart-button:hover,.main-btn:hover{background:#072d6b;color:#fff}
+.outline-btn{border:1px solid #0b3d91;color:#0b3d91;background:#fff;padding:10px 18px;border-radius:8px;font-weight:600;text-decoration:none}
+.hero{min-height:480px;display:flex;align-items:center;background:linear-gradient(120deg,#eaf4ff,#fff 55%,#dceeff);overflow:hidden}
+.hero h1{color:#0b3d91;font-size:48px;font-weight:700;line-height:1.15}
+.hero p{color:#52657d;font-size:17px;max-width:580px}
+.hero-card{background:#fff;padding:12px;border-radius:20px;box-shadow:0 18px 45px rgba(11,61,145,.15);transform:rotate(2deg)}
+.hero-card img{width:100%;height:390px;object-fit:cover;border-radius:15px}
+.section{padding:65px 0}
+.section-title{text-align:center;color:#0b3d91;font-weight:700;margin-bottom:10px}
+.section-subtitle{text-align:center;color:#64748b;margin-bottom:38px}
+.feature-box,.about-box,.contact-card{background:#fff;border-radius:13px;padding:25px;border:1px solid #e5edf7;height:100%}
+.feature-box:hover,.product-card:hover{transform:translateY(-5px);box-shadow:0 12px 30px rgba(11,61,145,.1)}
+.feature-icon{width:48px;height:48px;display:flex;align-items:center;justify-content:center;border-radius:10px;background:#e8f2ff;color:#0b3d91;font-size:18px;margin-bottom:15px}
+.product-card{background:#fff;border:1px solid #e4ebf3;border-radius:13px;overflow:hidden;height:100%;transition:.25s}
+.product-image{height:260px;width:100%;object-fit:cover}
+.product-info{padding:18px}
+.badge-blue{background:#e8f2ff;color:#0b3d91;font-size:12px}
+.price{color:#0b3d91;font-size:20px;font-weight:700}
+.old-price{color:#94a3b8;text-decoration:line-through;font-size:13px}
+.small-muted{color:#64748b;font-size:13px}
+.search-box{max-width:650px;margin:0 auto 30px}
+.filter-btn{border:1px solid #0b3d91;color:#0b3d91;background:#fff;border-radius:7px;padding:7px 14px;margin:4px}
+.filter-btn.active,.filter-btn:hover{background:#0b3d91;color:#fff}
+.cart-table{background:#fff;border-radius:12px;overflow:hidden;border:1px solid #e3ebf4}
+.empty-cart{text-align:center;padding:55px 20px;color:#64748b}
+.checkout-summary{background:#0b3d91;color:#fff;border-radius:13px;padding:25px}
+.ticker{position:fixed;bottom:0;left:0;width:100%;background:#062b65;color:#fff;height:40px;overflow:hidden;z-index:9999;display:flex;align-items:center}
+.ticker-text{white-space:nowrap;animation:tickerMove 20s linear infinite}
+@keyframes tickerMove{from{transform:translateX(100%)}to{transform:translateX(-100%)}}
+footer{background:#082f6f;color:#dbeafe;padding:35px 0}
+footer h5{color:#fff}
+@media(max-width:768px){.hero{min-height:auto;padding:60px 0}.hero h1{font-size:36px}.hero-card{margin-top:35px;transform:none}.hero-card img{height:300px}.section{padding:45px 0}}
+
+
+/* ============================= */
+/* ABOUT US PAGE */
+/* ============================= */
+
+.about-hero {
+    padding: 80px 0;
+    background: #f4f8ff;
+}
+
+.about-label {
+    color: #0b3d91;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+.about-hero h1 {
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 1.2;
+    color: #222;
+    margin-bottom: 20px;
+}
+
+.about-hero h1 span {
+    color: #0b3d91;
+}
+
+.about-intro {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #666;
+    max-width: 650px;
+    margin-bottom: 25px;
+}
+
+.about-image-box {
+    background: white;
+    padding: 45px 30px;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+.fashion-icon {
+    font-size: 70px;
+    margin-bottom: 15px;
+}
+
+.about-image-box h4 {
+    color: #0b3d91;
+    font-weight: 600;
+}
+
+.about-image-box p {
+    color: #666;
+    margin-bottom: 0;
+}
+
+
+/* About Box */
+
+.about-box {
+    background: white;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.07);
+    border-left: 5px solid #0b3d91;
+}
+
+.about-box h4 {
+    color: #0b3d91;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.about-box p {
+    color: #666;
+    line-height: 1.8;
+}
+
+
+/* Why Choose Us */
+
+.why-section {
+    background: #f4f8ff;
+    padding: 70px 0;
+}
+
+.feature-card {
+    background: white;
+    padding: 35px 25px;
+    text-align: center;
+    border-radius: 15px;
+    height: 100%;
+    transition: 0.3s;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+}
+
+.feature-icon {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.feature-card h4 {
+    color: #0b3d91;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.feature-card p {
+    color: #666;
+    line-height: 1.7;
+    margin-bottom: 0;
+}
+
+
+/* Mission */
+
+.mission-box {
+    background: #0b3d91;
+    color: white;
+    padding: 50px;
+    border-radius: 20px;
+}
+
+.mission-box .about-label {
+    color: #dbe8ff;
+}
+
+.mission-box h2 {
+    font-size: 32px;
+    font-weight: 600;
+    margin-bottom: 18px;
+}
+
+.mission-box h2 span {
+    color: #cfe0ff;
+}
+
+.mission-box p {
+    line-height: 1.8;
+    color: #e8efff;
+}
+
+.mission-icon {
+    font-size: 90px;
+}
+
+
+/* Mobile Responsive */
+
+@media (max-width: 768px) {
+
+    .about-hero {
+        padding: 55px 0;
+    }
+
+    .about-hero h1 {
+        font-size: 36px;
+    }
+
+    .about-box {
+        padding: 25px;
+    }
+
+    .mission-box {
+        padding: 30px;
+    }
+
+    .mission-box h2 {
+        font-size: 26px;
+    }
+
+}
+
+/* CONTACT PAGE */
+
+
+.contact-hero {
+    padding: 75px 0;
+    background: #f4f8ff;
+}
+
+.contact-label {
+    color: #0b3d91;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+.contact-hero h1 {
+    font-size: 46px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    color: #222;
+}
+
+.contact-hero h1 span {
+    color: #0b3d91;
+}
+
+.contact-hero p {
+    color: #666;
+    line-height: 1.8;
+    max-width: 650px;
+}
+
+.contact-hero-icon {
+    background: white;
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    font-size: 75px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+
+/* Contact Cards */
+
+.contact-card {
+    background: white;
+    padding: 35px 25px;
+    text-align: center;
+    border-radius: 15px;
+    height: 100%;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.07);
+    transition: 0.3s;
+}
+
+.contact-card:hover {
+    transform: translateY(-5px);
+}
+
+.contact-icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.contact-card h5 {
+    color: #0b3d91;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.contact-card p {
+    color: #333;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+.contact-card small {
+    color: #777;
+}
+
+
+/* Contact Form */
+
+.contact-form-section {
+    background: #f4f8ff;
+    padding: 70px 0;
+}
+
+.contact-form-box {
+    background: white;
+    padding: 40px;
+    border-radius: 18px;
+    box-shadow: 0 6px 25px rgba(0, 0, 0, 0.07);
+}
+
+.contact-form-box h2 {
+    color: #222;
+    font-weight: 600;
+}
+
+.contact-form-box p {
+    color: #777;
+}
+
+.form-label {
+    font-weight: 500;
+    color: #333;
+}
+
+.form-control {
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+.form-control:focus {
+    border-color: #0b3d91;
+    box-shadow: 0 0 0 0.15rem rgba(11, 61, 145, 0.15);
+}
+
+
+/* Mobile */
+
+@media (max-width: 768px) {
+
+    .contact-hero {
+        padding: 55px 0;
+    }
+
+    .contact-hero h1 {
+        font-size: 36px;
+    }
+
+    .contact-form-box {
+        padding: 25px;
+    }
+
+}
+
+.contact-hero-icon {
+    width: 220px;
+    height: 220px;
+    margin: auto;
+}
+
+.contact-hero-icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.10);
+}
